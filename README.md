@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://www.tudoriustin.com/tudor-iustin-profile.png" width="120" alt="Iustin Tudor" />
-
 # Hi, I'm Iustin Tudor
 
 **iOS Engineer · indie Apple developer · London**
