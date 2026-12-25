@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="510px" font-size="16px">
+<style>
+@font-face {
+src: local('Consolas'), local('Consolas Bold');
+font-family: 'ConsolasFallback';
+font-display: swap;
+-webkit-size-adjust: 109%;
+size-adjust: 109%;
+}
+.key {fill: #ffa657;}
+.value {fill: #a5d6ff;}
+.cc {fill: #616e7f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="510px" fill="#161b22" rx="15"/>
+<text x="15" y="30" fill="#c9d1d9" class="ascii">
+<tspan x="15" y="30"/>
+<tspan x="15" y="50">              .::::----::.</tspan>
+<tspan x="15" y="70">          :=+*8&amp;&amp;##&amp;#&amp;&amp;8&amp;8*=:</tspan>
+<tspan x="15" y="90">        :*8&amp;#&amp;#%%%%%%%%#&amp;&amp;&amp;&amp;8+.</tspan>
+<tspan x="15" y="110">       =8#%%###%%##%%%%%#&amp;&amp;&amp;&amp;&amp;*</tspan>
+<tspan x="15" y="130">      :*#%@@%##&amp;&amp;888&amp;######&amp;&amp;&amp;&amp;=</tspan>
+<tspan x="15" y="150">      =*%@@@%#&amp;8&amp;**888&amp;####%#%&amp;+</tspan>
+<tspan x="15" y="170">      =&amp;%@@@%%#&amp;&amp;+*88#&amp;#&amp;##&amp;##&amp;-</tspan>
+<tspan x="15" y="190">      :&amp;%%&amp;#&amp;88&amp;&amp;#&amp;88**8*+++8++.</tspan>
+<tspan x="15" y="210">       :**+*88***&amp;+-*====---=:==</tspan>
+<tspan x="15" y="230">       =+-++++++**=--====---::--</tspan>
+<tspan x="15" y="250">       .+-++===++8*++=---::::--.</tspan>
+<tspan x="15" y="270">        :=++==+*****++++=:::--:</tspan>
+<tspan x="15" y="290">          =**+****++==--=-===.</tspan>
+<tspan x="15" y="310">           +&amp;&amp;&amp;8++++=--=+8**:</tspan>
+<tspan x="15" y="330">            =&amp;%%#8+++*8&amp;&amp;8=:=#*:</tspan>
+<tspan x="15" y="350">          -&amp;8**8&amp;&amp;&amp;&amp;&amp;8*+=-:::+&amp;8=.</tspan>
+<tspan x="15" y="370">       .:+%#*++***++==---::::=8&amp;**+-.</tspan>
+<tspan x="15" y="390">   :-*&amp;**%%++++++++==---::::-+&amp;88&amp;&amp;&amp;&amp;8</tspan>
+<tspan x="15" y="410">=*8#%%88#%*--==+====---:--:--8&amp;888&amp;&amp;#%</tspan>
+<tspan x="15" y="430">##%%#&amp;&amp;##&amp;+::--:::::::::..:-+#888&amp;#&amp;%%</tspan>
+<tspan x="15" y="450">#%@%#@@#&amp;8=:.:::.........::=#%&amp;88&amp;&amp;#%%</tspan>
+<tspan x="15" y="470">%@@@@@@@%*=-..:::......:::*#@@@@%#&amp;#%%</tspan>
+<tspan x="15" y="490">%%%%@%@@%*--....::.....::*%%%@@%@@%##%</tspan>
+<tspan x="15" y="510"/>
+</text>
+<text x="390" y="30" fill="#c9d1d9">
+<tspan x="390" y="30">tudor@iustin</tspan> -———————————————————————————————————————————-—-
+<tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">iOS, iPadOS, macOS</tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Apple Silicon</tspan>
+<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">AI Engineer</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">Codex, Terminal</tspan>
+<tspan x="390" y="130" class="cc">. </tspan>
+<tspan x="390" y="150" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Python, Swift</tspan>
+<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Frameworks</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">PyTorch, MLX</tspan>
+<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">English, Romanian</tspan>
+<tspan x="390" y="210" class="cc">. </tspan>
+<tspan x="390" y="230" class="cc">. </tspan><tspan class="key">AI</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">RAG, NLP, AI Agents</tspan>
+<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Projects</tspan>:<tspan class="cc"> ............................................ </tspan><tspan class="value">Ergo</tspan>
+<tspan x="390" y="290">- Contact</tspan> -——————————————————————————————————————————————-—-
+<tspan x="390" y="310" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">tudoriustin_@naver.com</tspan>
+<tspan x="390" y="330" class="cc">. </tspan><tspan class="key">Site</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">tudoriustin.com</tspan>
+<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">tudoriustin-ml</tspan>
+<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">X</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">iustintudor_</tspan>
+<tspan x="390" y="390" class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="value">tudor-22</tspan>
+</text>
+</svg>
